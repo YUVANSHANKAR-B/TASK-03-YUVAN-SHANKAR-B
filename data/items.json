@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "name": "The Matrix",
+    "genres": ["sci-fi", "action", "thriller"],
+    "tags": ["fast-paced", "visually-stunning", "thought-provoking", "adventurous"],
+    "description": "A hacker discovers the reality he lives in is a simulated world created by machines."
+  },
+  {
+    "id": "2",
+    "name": "Inception",
+    "genres": ["sci-fi", "action", "thriller"],
+    "tags": ["thought-provoking", "visually-stunning", "suspenseful", "philosophical"],
+    "description": "A skilled thief who steals corporate secrets through dream-sharing technology."
+  },
+  {
+    "id": "3",
+    "name": "The Pursuit of Happyness",
+    "genres": ["drama", "romance"],
+    "tags": ["emotional", "heartwarming", "thought-provoking"],
+    "description": "A struggling salesman takes custody of his son and rebuilds their life."
+  },
+  {
+    "id": "4",
+    "name": "Forrest Gump",
+    "genres": ["drama", "romance"],
+    "tags": ["emotional", "heartwarming", "adventurous"],
+    "description": "The life of a man with an IQ of 75 who nonetheless achieves grand things in his life."
+  },
+  {
+    "id": "5",
+    "name": "The Dark Knight",
+    "genres": ["action", "thriller", "drama"],
+    "tags": ["dark", "suspenseful", "fast-paced", "philosophical"],
+    "description": "Batman faces the Joker, an anarchist mastermind who wants to plunge Gotham into anarchy."
+  },
+  {
+    "id": "6",
+    "name": "Spirited Away",
+    "genres": ["animation", "adventure"],
+    "tags": ["visually-stunning", "adventurous", "philosophical"],
+    "description": "A girl enters a magical world of spirits and must navigate her way to freedom."
+  },
+  {
+    "id": "7",
+    "name": "The Shawshank Redemption",
+    "genres": ["drama", "thriller"],
+    "tags": ["thought-provoking", "emotional", "suspenseful"],
+    "description": "Two imprisoned men bond over years, finding solace and eventual redemption."
+  },
+  {
+    "id": "8",
+    "name": "Eternal Sunshine of the Spotless Mind",
+    "genres": ["sci-fi", "drama", "romance"],
+    "tags": ["thought-provoking", "emotional", "philosophical"],
+    "description": "A couple undergo a procedure to have each other erased from their memories."
+  },
+  {
+    "id": "9",
+    "name": "Pulp Fiction",
+    "genres": ["thriller", "comedy"],
+    "tags": ["dark", "funny", "fast-paced"],
+    "description": "Multiple interconnected stories of Los Angeles criminals, framed around a single plot."
+  },
+  {
+    "id": "10",
+    "name": "Howl's Moving Castle",
+    "genres": ["animation", "adventure", "romance"],
+    "tags": ["visually-stunning", "adventurous", "heartwarming"],
+    "description": "A young woman cursed to live as an old woman seeks help from a mysterious wizard."
+  },
+  {
+    "id": "11",
+    "name": "Jurassic Park",
+    "genres": ["sci-fi", "action", "adventure"],
+    "tags": ["fast-paced", "visually-stunning", "adventurous"],
+    "description": "A visionary billionaire creates a theme park populated with cloned dinosaurs."
+  },
+  {
+    "id": "12",
+    "name": "Moonlight",
+    "genres": ["drama"],
+    "tags": ["emotional", "thought-provoking", "heartwarming"],
+    "description": "The odyssey of a Black man from childhood to adulthood as he grapples with his sexuality."
+  },
+  {
+    "id": "13",
+    "name": "Interstellar",
+    "genres": ["sci-fi", "adventure", "drama"],
+    "tags": ["visually-stunning", "thought-provoking", "emotional"],
+    "description": "A team of explorers travel through a wormhole in space to ensure humanity's survival."
+  },
+  {
+    "id": "14",
+    "name": "Parasite",
+    "genres": ["thriller", "drama"],
+    "tags": ["thought-provoking", "suspenseful", "dark"],
+    "description": "A poor family schemes to become employed by a wealthy household by infiltrating it."
+  },
+  {
+    "id": "15",
+    "name": "The Grand Budapest Hotel",
+    "genres": ["comedy", "adventure"],
+    "tags": ["funny", "visually-stunning", "adventurous"],
+    "description": "A writer encounters the owner of an aging high-class hotel in Budapest."
+  }
+]
